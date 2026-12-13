@@ -1,4 +1,4 @@
-/* Mentora — theme (light/dark) + language toggle buttons.
+/* GetUp — theme (light/dark) + language toggle buttons.
    Loaded in <head> after i18n.js. Applies the saved theme before first paint,
    then injects the two buttons into the top bar. */
 (function () {
