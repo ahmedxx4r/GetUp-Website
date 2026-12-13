@@ -1,12 +1,12 @@
 <p align="center"><img src="brand/nexlova-mark.png" alt="Nexlova" width="120"></p>
 
-# Mentora — تعلّم من التجربة
+# GetUp — تعلّم من التجربة
 
-Mentora منصة إرشاد (Mentorship Marketplace) في صورة نسخة أولية MVP ما زالت قيد التطوير، تربط الأشخاص الذين يواجهون مشكلة عملية بمرشدين لديهم خبرة سابقة في نفس المجال، بدل الاعتماد على محتوى نظري عام أو التخمين.
+GetUp منصة إرشاد (Mentorship Marketplace) في صورة نسخة أولية MVP ما زالت قيد التطوير، تربط الأشخاص الذين يواجهون مشكلة عملية بمرشدين لديهم خبرة سابقة في نفس المجال، بدل الاعتماد على محتوى نظري عام أو التخمين.
 
 ## المشكلة اللي بيحلها
 
-عندما يتعطل شخص في قرار أو مشكلة في عمله — مثل جذب أول عملاء، أو اختيار اتجاه تقني، أو خطوة مهنية — فهو غالبًا يضيّع وقتًا طويلًا في بحث عام لا يناسب حالته. Mentora تبدأ من المشكلة الفعلية نفسها: تصف ما تواجهه، تقارن بين مرشدين ذوي خبرة ذات صلة، ثم تحجز جلسة مركزة تخرج منها بقرارات أوضح وخطوات عملية تالية.
+عندما يتعطل شخص في قرار أو مشكلة في عمله — مثل جذب أول عملاء، أو اختيار اتجاه تقني، أو خطوة مهنية — فهو غالبًا يضيّع وقتًا طويلًا في بحث عام لا يناسب حالته. GetUp تبدأ من المشكلة الفعلية نفسها: تصف ما تواجهه، تقارن بين مرشدين ذوي خبرة ذات صلة، ثم تحجز جلسة مركزة تخرج منها بقرارات أوضح وخطوات عملية تالية.
 
 ## المميزات
 
@@ -20,13 +20,13 @@ Mentora منصة إرشاد (Mentorship Marketplace) في صورة نسخة أو
 
 ---
 
-# Mentora — Learn From Experience
+# GetUp — Learn From Experience
 
-Mentora is a mentorship marketplace MVP that is still in development. It connects people facing a real, practical problem with mentors who have already solved a similar one, instead of relying on generic theory or guesswork.
+GetUp is a mentorship marketplace MVP that is still in development. It connects people facing a real, practical problem with mentors who have already solved a similar one, instead of relying on generic theory or guesswork.
 
 ## Problem it solves
 
-When someone is stuck on a decision or problem in their work — getting their first customers, choosing a technical direction, or planning a career move — generic searching wastes time and rarely fits their situation. Mentora starts from the actual problem: describe what you are facing, compare mentors with relevant experience, then book a focused session and leave with clearer decisions and concrete next steps.
+When someone is stuck on a decision or problem in their work — getting their first customers, choosing a technical direction, or planning a career move — generic searching wastes time and rarely fits their situation. GetUp starts from the actual problem: describe what you are facing, compare mentors with relevant experience, then book a focused session and leave with clearer decisions and concrete next steps.
 
 ## Features
 
@@ -40,7 +40,7 @@ When someone is stuck on a decision or problem in their work — getting their f
 
 ---
 
-# Mentora — Online-ready MVP
+# GetUp — Online-ready MVP
 
 ## IMPORTANT: run the site through the Node.js server
 Do **not** open `login.html` directly as a `file:///...` page. Login, signup, sessions, admin authentication, and the API require the backend server.
@@ -48,7 +48,7 @@ Do **not** open `login.html` directly as a `file:///...` page. Login, signup, se
 ### Windows — easiest way
 1. Install Node.js 18+.
 2. Double-click `start.bat`.
-3. It starts the Mentora server and opens:
+3. It starts the GetUp server and opens:
    `http://localhost:3000/login.html`
 
 ### Command line
