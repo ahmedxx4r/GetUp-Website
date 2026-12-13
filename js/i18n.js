@@ -1,4 +1,4 @@
-/* Mentora — language layer (English / Arabic)
+/* GetUp — language layer (English / Arabic)
    Loaded in <head> on every page. Sets lang/dir before first paint,
    exposes LANG, AR (dictionary) and t(). Edit Arabic text in the AR object below. */
 (function () {
@@ -13,14 +13,14 @@
 
   var AR = window.AR = {
     /* ---- page titles ---- */
-    "Mentora — Learn From Experience": "Mentora — تعلّم من التجربة",
-    "Credits — Mentora": "الرصيد — Mentora",
-    "Dashboard — Mentora": "لوحة التحكم — Mentora",
-    "Log in — Mentora": "تسجيل الدخول — Mentora",
-    "Join Mentora — Mentora": "انضم إلى Mentora",
-    "Mentor Profile — Mentora": "ملف المرشد — Mentora",
-    "Find Mentors — Mentora": "ابحث عن مرشد — Mentora",
-    " — Mentora": " — Mentora",
+    "GetUp — Learn From Experience": "GetUp — تعلّم من التجربة",
+    "Credits — GetUp": "الرصيد — GetUp",
+    "Dashboard — GetUp": "لوحة التحكم — GetUp",
+    "Log in — GetUp": "تسجيل الدخول — GetUp",
+    "Join GetUp — GetUp": "انضم إلى GetUp",
+    "Mentor Profile — GetUp": "ملف المرشد — GetUp",
+    "Find Mentors — GetUp": "ابحث عن مرشد — GetUp",
+    " — GetUp": " — GetUp",
 
     /* ---- navigation / common ---- */
     "Find Mentors": "ابحث عن مرشد",
@@ -93,7 +93,7 @@
     "Real experience, on demand.": "خبرة حقيقية عند الطلب.",
     "Platform": "المنصة",
     "Find mentors": "ابحث عن مرشدين",
-    "Join Mentora": "انضم إلى Mentora",
+    "Join GetUp": "انضم إلى GetUp",
     "Company": "الشركة",
     "About": "من نحن",
 
@@ -167,7 +167,7 @@
     "Buy for $80": "اشترِ مقابل $80",
 
     /* ---- auth ---- */
-    "Log in to Mentora": "سجّل الدخول إلى Mentora",
+    "Log in to GetUp": "سجّل الدخول إلى GetUp",
     "Continue your journey with real-world experience.": "واصل رحلتك مع خبرات من أرض الواقع.",
     "Email": "البريد الإلكتروني",
     "Password": "كلمة المرور",
@@ -184,7 +184,7 @@
     "Create account": "إنشاء حساب",
     "Already have an account?": "لديك حساب بالفعل؟",
     "Demo login successful.": "تم تسجيل الدخول التجريبي بنجاح.",
-    "Account created — welcome to Mentora!": "تم إنشاء الحساب — مرحبًا بك في Mentora!"
+    "Account created — welcome to GetUp!": "تم إنشاء الحساب — مرحبًا بك في GetUp!"
   };
 
   window.t = function (s) {
