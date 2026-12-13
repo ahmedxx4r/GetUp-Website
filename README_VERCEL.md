@@ -1,4 +1,4 @@
-# Mentora — Vercel Ready
+# GetUp — Vercel Ready
 
 This package uses Vercel Functions + Neon Postgres for persistent accounts, login sessions, users, mentors, credits and admin data.
 
