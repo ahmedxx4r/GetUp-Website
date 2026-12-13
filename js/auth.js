@@ -21,8 +21,8 @@ async function fakeSignup(e){
  try{
   const r=await fetch("/api/signup",{method:"POST",headers:{"Content-Type":"application/json"},credentials:"same-origin",body:JSON.stringify({name,username,email,password})});
   const d=await r.json();
-  if(r.ok){toast("Account created — welcome to Mentora!");setTimeout(()=>location.href="dashboard.html",250);return}
+  if(r.ok){toast("Account created — welcome to GetUp!");setTimeout(()=>location.href="dashboard.html",250);return}
   toast(d.error||"Could not create account.");
- }catch(err){toast("Could not connect to Mentora.");}
+ }catch(err){toast("Could not connect to GetUp.");}
 }
 function toast(msg){const el=document.createElement("div");el.className="toast";el.textContent=msg;document.body.appendChild(el);setTimeout(()=>el.remove(),2500)}
